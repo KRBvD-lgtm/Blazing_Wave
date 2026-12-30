@@ -1,8 +1,7 @@
-
 <!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Blazing Wave | B2B Marketing for Blockchain Companies</title><meta name="description" content="Strategy, LinkedIn content and Google Ads for blockchain companies selling to businesses.">
 <meta property="og:title" content="Blazing Wave | B2B Marketing for Blockchain Companies"><meta property="og:description" content="Strategy, LinkedIn content and Google Ads for blockchain companies selling to businesses."><meta property="og:type" content="website">
-<link rel="icon" href="Logo(svg).svg">
+<link rel="icon" href="logo.svg">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--eg:#03203d;--st:#639cc5;--sc:#eb2f33;--ink:#03203d;--bg:#fff;--soft:color-mix(in srgb,var(--st) 16%,#fff)}
@@ -25,9 +24,13 @@ nav{display:flex;gap:1.25rem;order:3;width:100%}nav a{text-decoration:none;font-
 header,.hero{background:var(--eg);color:#fff}header a{color:#fff}
 .hero h1{color:var(--sc)}.hero .slogan{color:var(--st)}.blue .btn{font-size:1.19rem}
 .g{display:grid;gap:2rem}
-figure svg{width:100%;height:auto;background:var(--st);border-radius:6px 80px 6px 6px}
-.flow{stroke-dasharray:6 10;animation:run 1.6s linear infinite}.bob{animation:bob 6s ease-in-out infinite}
-@keyframes run{to{stroke-dashoffset:-32}}@keyframes bob{50%{transform:translateY(-8px)}}
+.flow-card{background:var(--st);border-radius:6px 80px 6px 6px;padding:1.5rem;display:grid;gap:.55rem;position:relative}
+.flow-step{background:var(--eg);color:#fff;border-radius:8px;padding:.75rem 1rem;text-align:center;font-weight:700;font-size:.98rem;line-height:1.3}
+.flow-step--accent{background:var(--sc)}
+.flow-branches{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.flow-arrow{text-align:center;color:#fff;font-weight:700;line-height:1;font-size:.95rem;user-select:none}
+.bob{animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
 details{border-bottom:1px solid var(--st);padding:1rem 0}summary{font-weight:700;cursor:pointer}details p{margin-top:.5rem}
 footer{padding:2.5rem 0;border-top:6px solid var(--st);text-align:center}
 footer p{margin-inline:auto}
@@ -44,11 +47,23 @@ footer p{margin-inline:auto}
 .tac strong{display:block;color:var(--eg)}
 @media(min-width:760px){.tac{grid-template-columns:14rem 1fr}.tac ul{grid-template-columns:1fr 1fr}}
 </style></head><body>
-<header><div class="w"><a class="logo" href="/"><img src="Logo(svg).svg" alt="Blazing Wave"></a>
+<header><div class="w"><a class="logo" href="/"><img src="logo.svg" alt="Blazing Wave"></a>
 <nav aria-label="Main"><a href="/about.html">About us</a><a href="/#faq">FAQ</a></nav>
 <a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book an audit</a></div></header><main><section class="hero"><div class="w g two"><div><p class="slogan">The blockchain grew up, so should your marketing.</p>
 <h1>B2B marketing that gets you in front of your buyers</h1>
-<p class="lead">We identify your ideal target companies and reach their decision-makers through LinkedIn and Google Ads.</p><div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div></div><figure><svg viewBox="0 0 400 510" role="img" aria-label="Four steps: 1. We define your target companies, create content for your buyer personas, distribute it using LinkedIn and Google Ads, and gather leads for your BD team"><path class="flow" d="M200 90V130M200 180V220M200 270C200 295 110 285 110 310M200 270C200 295 290 285 290 310M110 360C110 400 200 385 200 420M290 360C290 400 200 385 200 420" fill="none" stroke="#fff" stroke-width="3"/><g class="bob"><rect x="60" y="34" width="280" height="56" rx="8" fill="#03203d"/><text x="200" y="67" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">1. We define your target companies</text></g><g class="bob"><rect x="12" y="130" width="376" height="56" rx="8" fill="#03203d"/><text x="200" y="163" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">2. We create content for your buyer personas</text></g><g class="bob"><rect x="40" y="220" width="320" height="56" rx="8" fill="#03203d"/><text x="200" y="253" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">3. We distribute content using:</text></g><g class="bob"><rect x="30" y="310" width="160" height="56" rx="8" fill="#03203d"/><text x="110" y="343" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">LinkedIn</text></g><g class="bob"><rect x="210" y="310" width="160" height="56" rx="8" fill="#03203d"/><text x="290" y="343" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">Google Ads</text></g><g class="bob"><rect x="30" y="420" width="340" height="56" rx="8" fill="#eb2f33"/><text x="200" y="453" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">4. We gather leads for your BD team</text></g></svg></figure></div></section>
+<p class="lead">We identify your ideal target companies and reach their decision-makers through LinkedIn and Google Ads.</p><div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div></div><figure><div class="flow-card" role="group" aria-label="Four steps: 1. We define your target companies, 2. We create content for your buyer personas, 3. We distribute content using LinkedIn and Google Ads, 4. We gather leads for your BD team">
+<div class="flow-step bob">1. We define your target companies</div>
+<div class="flow-arrow" aria-hidden="true">↓</div>
+<div class="flow-step bob">2. We create content for your buyer personas</div>
+<div class="flow-arrow" aria-hidden="true">↓</div>
+<div class="flow-step bob">3. We distribute content using:</div>
+<div class="flow-branches">
+  <div class="flow-step bob">LinkedIn</div>
+  <div class="flow-step bob">Google Ads</div>
+</div>
+<div class="flow-arrow" aria-hidden="true">↓</div>
+<div class="flow-step flow-step--accent bob">4. We gather leads for your BD team</div>
+</div></figure></div></section>
 <section class="soft"><div class="w"><h2>The tactics we use across every channel</h2>
 <div class="tac"><h3>LinkedIn</h3><ul>
 <li><strong>Non-paid tactics</strong>Social selling and personal branding to increase organic reach.</li>
@@ -71,5 +86,3 @@ footer p{margin-inline:auto}
   <span style="--i:0">B</span><span style="--i:1">l</span><span style="--i:2">a</span><span style="--i:3">z</span><span style="--i:4">i</span><span style="--i:5">n</span><span style="--i:6">g</span><span class="sp" aria-hidden="true"></span><span style="--i:7">W</span><span style="--i:8">a</span><span style="--i:9">v</span><span style="--i:10">e</span>
 </div>
 <p>The blockchain grew up, so should your marketing.</p><p><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p></div></footer></body></html>
-
-```
