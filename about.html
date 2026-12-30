@@ -12,9 +12,9 @@ h1{font-size:clamp(2.2rem,7vw,3.4rem);color:var(--sc);margin-bottom:.75rem}h2{fo
 a{color:var(--eg)}:focus-visible{outline:3px solid var(--sc);outline-offset:3px}
 .w{max-width:70rem;margin:auto;padding:0 1.25rem}section{padding:3.5rem 0}p{max-width:62ch}
 header .w{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;padding-top:1rem;padding-bottom:1rem}
-.logo{display:flex;align-items:center;margin-right:auto;font-weight:700;text-decoration:none;flex-shrink:0}
-.logo img{display:block;width:auto;height:44px;max-width:none;margin:0;padding:0}
-@media(min-width:760px){.logo img{height:56px}}
+.logo{display:flex;align-items:center;margin-right:auto;text-decoration:none;flex-shrink:0}
+.logo img{display:block;width:auto;height:84px;border-radius:6px}
+@media(min-width:760px){.logo img{height:140px}}
 nav{display:flex;gap:1.25rem;order:3;width:100%}nav a{text-decoration:none;font-weight:600}
 .btn,.alt{display:inline-block;padding:.85rem 1.3rem;font-size:1.19rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--sc)}
 .btn{background:var(--sc);color:#fff}.alt{border-color:currentColor;color:inherit}
@@ -23,10 +23,12 @@ nav{display:flex;gap:1.25rem;order:3;width:100%}nav a{text-decoration:none;font-
 .blue{background:var(--eg);color:#fff}.soft{background:var(--soft)}
 header{background:var(--eg);color:#fff}header a{color:#fff}
 .g{display:grid;gap:2rem}
-.photo{display:block;width:100%;max-width:20rem;height:auto;border-radius:6px 80px 6px 6px}
-.role{max-width:20rem;margin:.5rem auto 0;font-size:1rem;font-weight:600;color:var(--st);text-align:center}
+.founder-card{margin-top:1.75rem;max-width:20rem}
+.photo{display:block;width:100%;height:auto;border-radius:6px 80px 6px 6px}
+.role{display:inline-block;margin-top:.55rem;font-size:1rem;font-weight:600;color:var(--st);text-decoration:none}
+.role:hover{text-decoration:underline}
 .about{display:grid;gap:2rem;align-items:start}
-@media(min-width:760px){nav{order:0;width:auto}.about{grid-template-columns:19rem minmax(0,1fr);gap:2.5rem}}
+@media(min-width:760px){nav{order:0;width:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 footer{padding:2.5rem 0;border-top:6px solid var(--st);text-align:center}
 footer p{margin-inline:auto}
@@ -45,15 +47,14 @@ footer p{margin-inline:auto}
 <section><div class="w">
 <div class="about">
   <div>
-    <img class="photo" src="kevin.jpg" alt="Kevin van Dorp, founder of Blazing Wave" width="640" height="640">
-    <p class="role">Kevin van Dorp · Founder</p>
-  </div>
-  <div>
     <h1>About us</h1>
     <p class="lead">Blazing Wave is a B2B marketing team built for blockchain companies.</p>
     <p class="copy">Founder Kevin van Dorp leads strategy and campaign execution. Before Blazing Wave, he was a senior programmatic specialist for Nestlé, Bayer, and Delta. He then moved into Web3, running campaigns for Animoca Brands and Chiliz. Later, he served as CMO of a Web3 gaming startup and joined a B2B IT agency.</p>
     <p class="copy">Our dedicated teams in India and Latin America come from the blockchain world and handle content, design, campaign anomaly monitoring, and day to day management using a follow the sun model. As such, your campaigns are worked on and looked after around the clock.</p>
-    <p class="copy"><a href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer">Connect with Kevin on LinkedIn</a></p>
+    <figure class="founder-card">
+      <img class="photo" src="kevin.jpg" alt="Kevin van Dorp, founder of Blazing Wave" width="640" height="640">
+      <figcaption><a class="role" href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer">Kevin van Dorp · Founder</a></figcaption>
+    </figure>
     <div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div>
   </div>
 </div></div></section>
