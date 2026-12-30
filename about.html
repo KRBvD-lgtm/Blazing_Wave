@@ -30,7 +30,14 @@ header{background:var(--eg);color:#fff}header a{color:#fff}
 .logo{width:128px;height:98px;overflow:hidden;border-radius:6px;flex-shrink:0}
 .logo img{width:190px;height:190px;max-width:none;padding:0;margin:-46px 0 0 -31px}
 @media(min-width:760px){.logo{width:190px;height:145px}.logo img{width:280px;height:280px;margin:-68px 0 0 -45px}}
-footer{padding:2rem 0;border-top:6px solid var(--st)}
+footer{padding:2.5rem 0;border-top:6px solid var(--st);text-align:center}
+footer p{margin-inline:auto}
+.brand-wave{display:inline-flex;flex-wrap:wrap;justify-content:center;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.05;letter-spacing:-.02em;color:var(--sc);margin-bottom:.75rem;cursor:default}
+.brand-wave .sp{width:.32em}
+.brand-wave span:not(.sp){display:inline-block;transition:color .25s ease}
+.brand-wave:hover span:not(.sp){animation:wave-ltr .75s ease-in-out both;animation-delay:calc(var(--i) * 45ms);color:var(--eg)}
+@keyframes wave-ltr{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@media(prefers-reduced-motion:reduce){.brand-wave:hover span:not(.sp){animation:none!important;color:var(--eg)}}
 </style></head><body>
 <header><div class="w"><a class="logo" href="/"><img src="Logo.png" alt="Blazing Wave"></a>
 <nav aria-label="Main"><a href="/about.html">About us</a><a href="/#faq">FAQ</a></nav>
@@ -44,9 +51,9 @@ footer{padding:2rem 0;border-top:6px solid var(--st)}
   </div>
   <div>
     <p class="lead"><strong>About us</strong></p>
-    <p class="lead">Blazing Wave is a B2B marketing team built for blockchain companies. We combine enterprise marketing discipline with hands on Web3 experience, applying B2B strategy and execution principles from IT to the blockchain industry.</p>
+    <p class="lead">Blazing Wave is a B2B marketing team built for blockchain companies.</p>
+    <p class="lead">Founder Kevin van Dorp leads strategy and campaign execution. Before Blazing Wave, he was a senior programmatic specialist for Nestlé, Bayer, and Delta. He then moved into Web3, running campaigns for Animoca Brands and Chiliz. Later, he served as CMO of a Web3 gaming startup and joined a B2B IT agency.</p>
     <p class="lead">Our dedicated teams in India and Latin America come from the blockchain world and handle content, design, campaign anomaly monitoring, and day to day management using a follow the sun model. As such, your campaigns are worked on and looked after around the clock.</p>
-    <p class="lead">Founder Kevin van Dorp personally leads strategy and campaign execution. Before Blazing Wave, he worked as a senior programmatic specialist for Fortune 500 brands such as Nestlé, Bayer and Delta, ran campaigns for Web3 names like Animoca Brands and Chiliz, served as CMO of a Web3 gaming startup, and joined a B2B IT agency.</p>
     <p class="lead"><a href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/">Connect with Kevin on LinkedIn</a></p>
     <div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div>
   </div>
@@ -54,6 +61,10 @@ footer{padding:2rem 0;border-top:6px solid var(--st)}
 <section class="blue"><div class="w"><h2>Can your next customer find you?</h2><p class="lead">In a 30-minute audit we check how we can improve your marketing.</p>
 <div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div></div></section>
 </main>
-<footer><div class="w"><strong>Blazing Wave</strong><p class="lead">The blockchain grew up, so should your marketing.</p><p class="lead"><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p></div></footer></body></html>
+<footer><div class="w">
+<div class="brand-wave" aria-label="Blazing Wave">
+  <span style="--i:0">B</span><span style="--i:1">l</span><span style="--i:2">a</span><span style="--i:3">z</span><span style="--i:4">i</span><span style="--i:5">n</span><span style="--i:6">g</span><span class="sp" aria-hidden="true"></span><span style="--i:7">W</span><span style="--i:8">a</span><span style="--i:9">v</span><span style="--i:10">e</span>
+</div>
+<p class="lead">The blockchain grew up, so should your marketing.</p><p class="lead"><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p></div></footer></body></html>
 
 ```
