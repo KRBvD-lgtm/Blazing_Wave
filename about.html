@@ -1,39 +1,60 @@
-<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About us | Blazing Wave</title><meta name="description" content="Meet the global B2B blockchain marketing team behind Blazing Wave.">
+<meta property="og:title" content="About us | Blazing Wave"><meta property="og:description" content="Meet the global B2B blockchain marketing team behind Blazing Wave."><meta property="og:type" content="website">
 <link rel="icon" href="Logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}
-body{font:400 1.05rem/1.65 'Instrument Sans',system-ui,sans-serif;color:#03203d;background:#fff}
-h1{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.08}
-.w{max-width:70rem;margin:auto;padding:0 1.25rem}p{max-width:62ch;margin-top:1.25rem;font-size:1.2rem}
-header{background:#03203d}header .w{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;padding-top:1rem;padding-bottom:1rem}
-.logo{margin-right:auto;width:128px;height:98px;overflow:hidden;border-radius:6px}
-.logo img{display:block;width:190px;height:190px;max-width:none;margin:-46px 0 0 -31px}
-header nav a{color:#fff;text-decoration:none;font-weight:600;margin-right:1rem}
-.btn{display:inline-block;padding:.85rem 1.3rem;border-radius:6px;background:#eb2f33;color:#fff;font-weight:700;text-decoration:none}
-main{padding:3.5rem 0}a{color:#03203d}footer{padding:2rem 0;border-top:6px solid #639cc5}
+:root{--eg:#03203d;--st:#639cc5;--sc:#eb2f33;--ink:#03203d;--bg:#fff;--soft:color-mix(in srgb,var(--st) 16%,#fff)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.65 'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);color:var(--sc)}h2{font-size:clamp(1.8rem,5.5vw,3rem);margin-bottom:1rem}h3{font-size:1.35rem;margin-bottom:.4rem}
+a{color:var(--eg)}:focus-visible{outline:3px solid var(--sc);outline-offset:3px}
+.w{max-width:70rem;margin:auto;padding:0 1.25rem}section{padding:3.5rem 0}p{max-width:62ch}
+header .w{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;padding-top:1rem;padding-bottom:1rem}
+.logo{margin-right:auto;font-weight:700;text-decoration:none}.logo img{display:block}
+nav{display:flex;gap:1.25rem;order:3;width:100%}nav a{text-decoration:none;font-weight:600}
+.btn,.alt{display:inline-block;padding:.85rem 1.3rem;font-size:1.19rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--sc)}
+.btn{background:var(--sc);color:#fff}.alt{border-color:currentColor;color:inherit}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.lead{font-size:1.2rem;margin-top:1.25rem}.slogan{font-weight:700;color:var(--st);margin-bottom:.75rem;font-size:1.2rem}
+.blue{background:var(--eg);color:#fff}.soft{background:var(--soft)}
+header,.hero{background:var(--eg);color:#fff}header a{color:#fff}
+.g{display:grid;gap:2rem}
 .photo{display:block;width:100%;max-width:20rem;height:auto;border-radius:6px 80px 6px 6px}
-.role{max-width:20rem;margin:.5rem auto 0;font-size:1rem;font-weight:600;color:#639cc5;text-align:center}
+.role{max-width:20rem;margin:.5rem auto 0;font-size:1rem;font-weight:600;color:var(--st);text-align:center}
 .about{display:grid;gap:2rem;align-items:start}
-@media(min-width:760px){.about{grid-template-columns:19rem minmax(0,1fr);gap:2.5rem}}
+@media(min-width:760px){nav{order:0;width:auto}.about{grid-template-columns:19rem minmax(0,1fr);gap:2.5rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.logo{width:128px;height:98px;overflow:hidden;border-radius:6px;flex-shrink:0}
+.logo img{width:190px;height:190px;max-width:none;padding:0;margin:-46px 0 0 -31px}
+@media(min-width:760px){.logo{width:190px;height:145px}.logo img{width:280px;height:280px;margin:-68px 0 0 -45px}}
+footer{padding:2rem 0;border-top:6px solid var(--st)}
 </style></head><body>
 <header><div class="w"><a class="logo" href="/"><img src="Logo.png" alt="Blazing Wave"></a>
 <nav aria-label="Main"><a href="/about.html">About us</a><a href="/#faq">FAQ</a></nav>
 <a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book an audit</a></div></header>
-<main><div class="w">
+<main>
+<section class="hero"><div class="w">
+<p class="slogan">The blockchain grew up, so should your marketing.</p>
+<h1>About us</h1>
+<p class="lead">A global B2B marketing team built for blockchain companies.</p>
+</div></section>
+<section><div class="w">
 <div class="about">
   <div>
     <img class="photo" src="kevin.jpg" alt="Kevin van Dorp, founder of Blazing Wave" width="640" height="640">
     <p class="role">Kevin van Dorp · Founder</p>
   </div>
   <div>
-    <h1>About us</h1>
-    <p>Blazing Wave is a B2B marketing team built for blockchain companies. We combine enterprise marketing discipline with hands on Web3 experience, applying B2B strategy and execution principles from IT to the blockchain industry.</p>
-    <p>Our dedicated teams in India and Latin America come from the blockchain world and handle content, design, campaign anomaly monitoring, and day to day management using a follow the sun model. As such, your campaigns are worked on and looked after around the clock.</p>
-    <p>Founder Kevin van Dorp personally leads strategy and campaign execution. Before Blazing Wave, he worked as a senior programmatic specialist for Fortune 500 brands such as Nestlé, Bayer and Delta, ran campaigns for Web3 names like Animoca Brands and Chiliz, served as CMO of a Web3 gaming startup, and joined a B2B IT agency.</p>
-    <p><a href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/">Connect with Kevin on LinkedIn</a></p>
-    <p><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></p>
+    <p class="lead">Blazing Wave is a B2B marketing team built for blockchain companies. We combine enterprise marketing discipline with hands on Web3 experience, applying B2B strategy and execution principles from IT to the blockchain industry.</p>
+    <p class="lead">Our dedicated teams in India and Latin America come from the blockchain world and handle content, design, campaign anomaly monitoring, and day to day management using a follow the sun model. As such, your campaigns are worked on and looked after around the clock.</p>
+    <p class="lead">Founder Kevin van Dorp personally leads strategy and campaign execution. Before Blazing Wave, he worked as a senior programmatic specialist for Fortune 500 brands such as Nestlé, Bayer and Delta, ran campaigns for Web3 names like Animoca Brands and Chiliz, served as CMO of a Web3 gaming startup, and joined a B2B IT agency.</p>
+    <p class="lead"><a href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/">Connect with Kevin on LinkedIn</a></p>
+    <div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div>
   </div>
-</div></div></main>
-<footer><div class="w"><strong>Blazing Wave</strong><p>The blockchain grew up, so should your marketing.</p></div></footer></body></html>
+</div></div></section>
+<section class="blue"><div class="w"><h2>Can your next customer find you?</h2><p class="lead">In a 30-minute audit we check how we can improve your marketing.</p>
+<div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div></div></section>
+</main>
+<footer><div class="w"><strong>Blazing Wave</strong><p class="lead">The blockchain grew up, so should your marketing.</p><p class="lead"><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p></div></footer></body></html>
