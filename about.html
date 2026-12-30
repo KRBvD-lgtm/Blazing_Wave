@@ -18,7 +18,7 @@ header .w{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;paddi
 nav{display:flex;gap:1.25rem;order:3;width:100%}nav a{text-decoration:none;font-weight:600}
 .btn,.alt{display:inline-block;padding:.85rem 1.3rem;font-size:1.19rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--sc)}
 .btn{background:var(--sc);color:#fff}.alt{border-color:currentColor;color:inherit}
-.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:1.75rem}
 .lead{font-size:1.2rem;margin-top:1.25rem}.copy{font-size:1.08rem;margin-top:1rem}.slogan{font-weight:700;color:var(--st);margin-bottom:.75rem;font-size:1.2rem}
 .blue{background:var(--eg);color:#fff}.soft{background:var(--soft)}
 header{background:var(--eg);color:#fff}header a{color:#fff}
@@ -28,7 +28,8 @@ header{background:var(--eg);color:#fff}header a{color:#fff}
 .photo{display:block;width:100%;height:auto;border-radius:6px 80px 6px 6px}
 .role{display:inline-block;margin-top:.55rem;font-size:1rem;font-weight:600;color:var(--st);text-decoration:none;text-align:center}
 .role:hover{text-decoration:underline}
-.about{display:grid;gap:2rem;align-items:start}
+.about{max-width:42rem;margin:0 auto;text-align:center}
+.about p{margin-inline:auto}
 @media(min-width:760px){nav{order:0;width:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 footer{padding:2.5rem 0;border-top:6px solid var(--st);text-align:center}
