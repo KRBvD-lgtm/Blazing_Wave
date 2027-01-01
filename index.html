@@ -1,4 +1,3 @@
-
 <!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Blazing Wave | B2B Marketing for Blockchain Companies</title><meta name="description" content="Strategy, LinkedIn content and Google Ads for blockchain companies selling to businesses.">
 <meta property="og:title" content="Blazing Wave | B2B Marketing for Blockchain Companies"><meta property="og:description" content="Strategy, LinkedIn content and Google Ads for blockchain companies selling to businesses."><meta property="og:type" content="website">
@@ -257,13 +256,16 @@ details a{font-weight:600}
 
 /* Footer */
 footer{
-  padding:3.25rem 0 2.75rem;
-  background:var(--bg);
-  border-top:4px solid var(--st);
+  padding:3.5rem 0 3rem;
+  color:#fff;
+  background:
+    radial-gradient(760px 260px at 50% 0%,color-mix(in srgb,var(--st) 22%,transparent),transparent 70%),
+    linear-gradient(180deg,var(--eg) 0%,var(--eg-deep) 100%);
   text-align:center;
 }
-footer p{margin:.5rem auto 0;color:var(--muted)}
-footer a{font-weight:600}
+footer p{margin:.55rem auto 0;color:color-mix(in srgb,#fff 78%,transparent)}
+footer a{color:#fff;font-weight:600;text-decoration-color:color-mix(in srgb,var(--st) 70%,transparent);text-underline-offset:3px}
+footer a:hover{color:var(--st)}
 .brand-wave{
   display:inline-flex;
   flex-wrap:wrap;
@@ -280,11 +282,11 @@ footer a{font-weight:600}
 }
 .brand-wave .sp{width:.3em}
 .brand-wave span:not(.sp){display:inline-block;color:inherit;transition:color .25s ease}
-.brand-wave:hover,.brand-wave:focus-visible{color:var(--eg)}
+.brand-wave:hover,.brand-wave:focus-visible{color:#fff}
 .brand-wave:hover span:not(.sp),.brand-wave:focus-visible span:not(.sp){
   animation:wave-ltr .9s ease-in-out infinite;
   animation-delay:calc(var(--i) * 45ms);
-  color:var(--eg);
+  color:#fff;
 }
 @keyframes wave-ltr{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 
@@ -294,7 +296,7 @@ footer a{font-weight:600}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;scroll-behavior:auto!important;transition:none!important}
-  .brand-wave:hover span:not(.sp),.brand-wave:focus-visible span:not(.sp){animation:none!important;color:var(--eg)}
+  .brand-wave:hover span:not(.sp),.brand-wave:focus-visible span:not(.sp){animation:none!important;color:#fff}
 }
 </style></head><body>
 <header><div class="w"><a class="logo" href="/"><img src="logo.svg" alt=""><span>Blazing Wave</span></a>
@@ -360,5 +362,3 @@ footer a{font-weight:600}
 <p>The blockchain grew up, so should your marketing.</p>
 <p><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p>
 </div></footer></body></html>
-
-```
