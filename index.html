@@ -160,65 +160,142 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 
 /* Layout */
 .g{display:grid;gap:2.25rem}
-@media(min-width:860px){.two{grid-template-columns:1.12fr .88fr;align-items:center;gap:3rem}}
+@media(min-width:860px){.two{grid-template-columns:1.05fr .95fr;align-items:center;gap:2.75rem}}
 
-/* Funnel Card */
+/* Methodology Ledger */
 figure{margin:0}
-.flow-card{
-  background:linear-gradient(165deg,color-mix(in srgb,var(--st) 24%,var(--eg)) 0%,color-mix(in srgb,var(--eg) 92%,#000) 100%);
-  border:1px solid color-mix(in srgb,var(--st) 38%,transparent);
-  border-radius:14px 88px 14px 14px;
-  padding:1.65rem;
-  display:grid;
-  gap:.25rem;
-  box-shadow:0 24px 60px rgba(0,0,0,.35);
-  animation:bob 7s ease-in-out infinite;
+.method-card{
+  background:color-mix(in srgb,var(--eg-deep) 88%,#fff 4%);
+  border:1px solid color-mix(in srgb,var(--st) 34%,transparent);
+  border-radius:12px;
+  padding:1.35rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.32);
 }
-.flow-step{
-  background:color-mix(in srgb,var(--eg-deep) 86%,#fff 6%);
-  color:#fff;
-  border:1px solid var(--line-dark);
-  border-radius:10px;
-  padding:.85rem 1.05rem;
-  text-align:center;
-  font-weight:600;
-  font-size:.96rem;
-  line-height:1.35;
+.method-head{
+  padding-bottom:.9rem;
+  margin-bottom:.9rem;
+  border-bottom:1px solid var(--line-dark);
 }
-.flow-step--accent{
-  background:var(--sc);
-  border-color:color-mix(in srgb,#fff 24%,transparent);
-  box-shadow:0 10px 26px color-mix(in srgb,var(--sc) 38%,transparent);
-}
-.flow-branches{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
-.flow-arrow{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  height:20px;
-  color:var(--st);
+.method-eyebrow{
+  font-size:.72rem;
   font-weight:700;
-  font-size:.95rem;
-  user-select:none;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--st);
+  margin-bottom:.25rem;
 }
-.flow-arrow--split{gap:3.2rem}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.method-title{
+  font-family:'Bricolage Grotesque',system-ui,sans-serif;
+  font-size:1.3rem;
+  color:#fff;
+  letter-spacing:-.02em;
+}
+.method-list{
+  display:grid;
+  gap:.6rem;
+}
+.method-row{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:.85rem;
+  padding:.8rem .95rem;
+  border-radius:10px;
+  background:color-mix(in srgb,#fff 4%,transparent);
+  border:1px solid var(--line-dark);
+}
+.method-step-label{
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--st);
+  margin-bottom:.2rem;
+}
+.method-desc{
+  font-size:.9rem;
+  line-height:1.4;
+  color:color-mix(in srgb,#fff 84%,transparent);
+}
+.method-tag{
+  flex-shrink:0;
+  font-size:.74rem;
+  font-weight:600;
+  color:color-mix(in srgb,#fff 88%,transparent);
+  padding:.25rem .55rem;
+  border-radius:6px;
+  background:color-mix(in srgb,var(--st) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--st) 28%,transparent);
+  white-space:nowrap;
+}
+.method-chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+  margin-top:.55rem;
+}
+.method-chips span{
+  font-size:.74rem;
+  font-weight:600;
+  color:color-mix(in srgb,#fff 82%,transparent);
+  padding:.18rem .5rem;
+  border-radius:6px;
+  border:1px solid var(--line-dark);
+  background:color-mix(in srgb,var(--eg-deep) 65%,#000);
+}
+.method-row--accent{
+  background:color-mix(in srgb,var(--sc) 16%,var(--eg-deep));
+  border-color:color-mix(in srgb,var(--sc) 68%,transparent);
+}
+.method-row--accent .method-step-label{color:#ff9b9d}
+.method-row--accent .method-tag{
+  background:color-mix(in srgb,var(--sc) 24%,transparent);
+  border-color:color-mix(in srgb,var(--sc) 55%,transparent);
+  color:#fff;
+}
 
 /* Tactics cards */
+.sec-eyebrow{
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:.45rem;
+}
 .tac-grid{display:grid;gap:1.5rem;margin-top:1.5rem}
 @media(min-width:760px){.tac-grid{grid-template-columns:1fr 1fr}}
 .tac{
   background:#fff;
   border:1px solid var(--line);
-  border-radius:14px;
+  border-radius:12px;
   padding:1.75rem;
-  box-shadow:0 10px 30px color-mix(in srgb,var(--eg) 6%,transparent);
+  box-shadow:0 8px 24px color-mix(in srgb,var(--eg) 5%,transparent);
 }
-.tac h3{
-  color:var(--eg);
+.tac-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.75rem;
   padding-bottom:.85rem;
   border-bottom:1px solid var(--line);
   margin-bottom:1.15rem;
+}
+.tac-head h3{
+  color:var(--eg);
+  margin-bottom:0;
+}
+.tac-badge{
+  font-size:.75rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:var(--eg);
+  background:var(--soft);
+  border:1px solid var(--line);
+  border-radius:6px;
+  padding:.25rem .6rem;
+  white-space:nowrap;
 }
 .tac ul{display:grid;gap:1.15rem;list-style:none;padding:0}
 .tac li{color:var(--muted);font-size:.98rem}
@@ -306,29 +383,53 @@ footer a:hover{color:var(--st)}
 <div>
 <h1>B2B marketing that <em>gets you in front</em> of your buyers</h1>
 </div>
-<figure><div class="flow-card" role="group" aria-label="Four steps: 1. We define your target companies, 2. We create content for your buyer personas, 3. We distribute content using LinkedIn and Google Ads, 4. We gather leads for your BD team">
-<div class="flow-step">1. We define your target companies</div>
-<div class="flow-arrow" aria-hidden="true">↓</div>
-<div class="flow-step">2. We create content for your buyer personas</div>
-<div class="flow-arrow" aria-hidden="true">↓</div>
-<div class="flow-step">3. We distribute content using:</div>
-<div class="flow-branches">
-  <div class="flow-step">LinkedIn</div>
-  <div class="flow-step">Google Ads</div>
+<figure><div class="method-card" role="group" aria-label="Our B2B Methodology: 01 Account definition, 02 Persona assets, 03 Targeted distribution, 04 Pipeline generation">
+<div class="method-head">
+  <div class="method-eyebrow">01–04 Systematic Pipeline</div>
+  <div class="method-title">Our B2B Methodology</div>
 </div>
-<div class="flow-arrow flow-arrow--split" aria-hidden="true"><span>↓</span><span>↓</span></div>
-<div class="flow-step flow-step--accent">4. We gather leads for your BD team</div>
+<div class="method-list">
+  <div class="method-row">
+    <div>
+      <div class="method-step-label">01 / Account Definition</div>
+      <div class="method-desc">Define ideal target companies &amp; decision-makers</div>
+    </div>
+    <span class="method-tag">ICP mapping</span>
+  </div>
+  <div class="method-row">
+    <div>
+      <div class="method-step-label">02 / Persona Assets</div>
+      <div class="method-desc">Develop thought leadership &amp; case study content</div>
+    </div>
+    <span class="method-tag">Content creation</span>
+  </div>
+  <div class="method-row">
+    <div>
+      <div class="method-step-label">03 / Targeted Distribution</div>
+      <div class="method-desc">Execute precision LinkedIn &amp; Google Ads campaigns</div>
+      <div class="method-chips"><span>LinkedIn Paid</span><span>Google Search</span></div>
+    </div>
+  </div>
+  <div class="method-row method-row--accent">
+    <div>
+      <div class="method-step-label">04 / Pipeline Generation</div>
+      <div class="method-desc">Deliver qualified, sales-ready leads to your BD team</div>
+    </div>
+    <span class="method-tag">Qualified Leads</span>
+  </div>
+</div>
 </div></figure>
 </div></section>
 
 <section class="soft"><div class="w">
-<h2>The tactics we use across every channel</h2>
+<div class="sec-eyebrow">Capabilities &amp; Channels</div>
+<h2>The tactics we deploy across every channel</h2>
 <div class="tac-grid">
-<div class="tac"><h3>LinkedIn</h3><ul>
+<div class="tac"><div class="tac-head"><h3>LinkedIn</h3><span class="tac-badge">Account Penetration</span></div><ul>
 <li><strong>Non-paid tactics</strong>Social selling and personal branding to increase organic reach.</li>
 <li><strong>Paid tactics</strong>Ads that promote case studies as social proof, thought leader ads to build authority, and lead campaigns to generate leads.</li>
 </ul></div>
-<div class="tac"><h3>Google Ads</h3><ul>
+<div class="tac"><div class="tac-head"><h3>Google Ads</h3><span class="tac-badge">Search Demand Capture</span></div><ul>
 <li><strong>Brand campaigns</strong>Protect searches for your own name.</li>
 <li><strong>Keyword campaigns</strong>Reach teams looking for solutions like yours.</li>
 <li><strong>Competitor campaigns</strong>Show up when buyers compare alternatives.</li>
