@@ -52,15 +52,21 @@ header{
 header .w{
   display:flex;
   align-items:center;
-  gap:1.5rem;
+  gap:1.25rem;
   padding-top:.7rem;
   padding-bottom:.7rem;
 }
-.logo{
+.brand-group{
   display:flex;
+  flex-direction:column;
+  gap:.18rem;
+  margin-right:auto;
+  min-width:0;
+}
+.logo{
+  display:inline-flex;
   align-items:center;
   gap:.7rem;
-  margin-right:auto;
   text-decoration:none;
   flex-shrink:0;
   color:#fff;
@@ -72,10 +78,17 @@ header .w{
 .logo img{
   display:block;
   width:auto;
-  height:58px;
+  height:54px;
   border-radius:6px;
 }
-@media(min-width:760px){.logo img{height:76px}}
+@media(min-width:760px){.logo img{height:64px}}
+.header-tagline{
+  font-size:.82rem;
+  line-height:1.25;
+  font-weight:500;
+  color:color-mix(in srgb,var(--st) 90%,#fff);
+  letter-spacing:.01em;
+}
 nav{display:flex;align-items:center;gap:1.5rem}
 nav a{
   color:color-mix(in srgb,#fff 86%,transparent);
@@ -132,28 +145,8 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
   mask-image:radial-gradient(ellipse 80% 75% at 65% 40%,#000 20%,transparent 85%);
 }
 .hero .w{position:relative}
-.slogan{
-  display:inline-flex;
-  align-items:center;
-  gap:.5rem;
-  font-weight:600;
-  color:var(--st);
-  margin-bottom:1rem;
-  font-size:.96rem;
-  letter-spacing:.02em;
-  padding:.35rem .75rem;
-  border-radius:999px;
-  background:color-mix(in srgb,var(--st) 14%,transparent);
-  border:1px solid color-mix(in srgb,var(--st) 30%,transparent);
-}
 .hero h1{color:#fff}
 .hero h1 em{font-style:normal;color:var(--sc)}
-.lead{
-  font-size:1.18rem;
-  line-height:1.6;
-  margin-top:1.25rem;
-  color:color-mix(in srgb,#fff 84%,transparent);
-}
 
 /* Surfaces */
 .soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -299,17 +292,19 @@ footer a:hover{color:var(--st)}
   .brand-wave:hover span:not(.sp),.brand-wave:focus-visible span:not(.sp){animation:none!important;color:#fff}
 }
 </style></head><body>
-<header><div class="w"><a class="logo" href="/"><img src="logo.svg" alt=""><span>Blazing Wave</span></a>
+<header><div class="w">
+<div class="brand-group">
+  <a class="logo" href="/"><img src="logo.svg" alt=""><span>Blazing Wave</span></a>
+  <span class="header-tagline">The blockchain grew up, so should your marketing.</span>
+</div>
 <nav aria-label="Main"><a href="/about.html">About us</a><a href="/#faq">FAQ</a></nav>
-<a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book an audit</a></div></header>
+<a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book an audit</a>
+</div></header>
 
 <main>
 <section class="hero"><div class="w g two">
 <div>
-<p class="slogan">The blockchain grew up, so should your marketing.</p>
 <h1>B2B marketing that <em>gets you in front</em> of your buyers</h1>
-<p class="lead">We identify your ideal target companies and reach their decision-makers through LinkedIn and Google Ads.</p>
-<div class="acts"><a class="btn" href="mailto:info@blazingwave.agency?subject=Visibility%20audit">Book my 30-minute audit</a></div>
 </div>
 <figure><div class="flow-card" role="group" aria-label="Four steps: 1. We define your target companies, 2. We create content for your buyer personas, 3. We distribute content using LinkedIn and Google Ads, 4. We gather leads for your BD team">
 <div class="flow-step">1. We define your target companies</div>
