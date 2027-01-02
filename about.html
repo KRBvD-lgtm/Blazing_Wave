@@ -153,31 +153,72 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 /* Founder card */
 .founder-card{
   margin:2.25rem auto 0;
-  max-width:21rem;
-  text-align:center;
-  background:var(--soft);
+  max-width:23rem;
+  text-align:left;
+  background:#fff;
   border:1px solid var(--line);
-  border-radius:14px 92px 14px 14px;
-  padding:.85rem .85rem 1.15rem;
-  box-shadow:0 16px 40px color-mix(in srgb,var(--eg) 10%,transparent);
+  border-radius:12px;
+  padding:.95rem;
+  box-shadow:0 14px 36px color-mix(in srgb,var(--eg) 9%,transparent);
 }
-.founder-card figcaption{display:flex;justify-content:center;width:100%}
 .photo{
   display:block;
   width:100%;
   height:auto;
-  border-radius:8px 82px 8px 8px;
+  border-radius:8px;
+}
+.founder-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.75rem;
+  margin-top:.85rem;
 }
 .role{
-  display:inline-block;
-  margin-top:.85rem;
   font-size:1rem;
   font-weight:700;
   color:var(--eg);
   text-decoration:none;
-  text-align:center;
 }
 .role:hover{color:var(--sc);text-decoration:underline}
+.li-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:1.45rem;
+  height:1.45rem;
+  border-radius:4px;
+  background:var(--st);
+  color:#fff;
+  font-size:.78rem;
+  font-weight:700;
+  text-decoration:none;
+  flex-shrink:0;
+}
+.li-badge:hover{background:var(--eg)}
+.founder-tags{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.45rem;
+  margin-top:.85rem;
+}
+.founder-tag{
+  display:inline-block;
+  font-size:.76rem;
+  line-height:1.35;
+  color:var(--muted);
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:6px;
+  padding:.32rem .6rem;
+}
+.founder-tag strong{
+  color:var(--ink);
+  font-weight:700;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+}
 
 /* CTA Band */
 .blue{
@@ -253,7 +294,18 @@ footer a:hover{color:var(--st)}
     <p class="copy">Today he directs a team of market analysts and performance marketers focused on blockchain. With specialists across three continents working on a follow the sun schedule, campaigns are monitored and optimized around the clock.</p>
     <figure class="founder-card">
       <img class="photo" src="kevin.jpg" alt="Kevin van Dorp, founder of Blazing Wave" width="640" height="640">
-      <figcaption><a class="role" href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer">Kevin van Dorp · Founder</a></figcaption>
+      <figcaption>
+        <div class="founder-meta">
+          <a class="role" href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer">Kevin van Dorp · Founder</a>
+          <a class="li-badge" href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer" aria-label="Kevin van Dorp on LinkedIn">in</a>
+        </div>
+        <div class="founder-tags">
+          <span class="founder-tag"><strong>Programmatic</strong> - Fortune 500 (Nestlé, Bayer, Delta)</span>
+          <span class="founder-tag"><strong>Web3 Growth</strong> - Animoca Brands, Chiliz</span>
+          <span class="founder-tag"><strong>B2B Product Marketing</strong> - Dutch IT Enterprise</span>
+          <span class="founder-tag"><strong>Operations</strong> - 24/7 Follow-the-Sun Network</span>
+        </div>
+      </figcaption>
     </figure>
   </div>
 </div></div></section>
