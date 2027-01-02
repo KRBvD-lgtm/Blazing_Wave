@@ -1,0 +1,390 @@
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://formspree.io; base-uri 'none'; form-action 'self' https://formspree.io"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book an Audit | Blazing Wave</title><meta name="description" content="Request a B2B marketing visibility audit for your blockchain company.">
+<meta property="og:title" content="Book an Audit | Blazing Wave"><meta property="og:description" content="Request a B2B marketing visibility audit for your blockchain company."><meta property="og:type" content="website">
+<link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --eg:#03203d;
+  --eg-deep:#02162b;
+  --st:#639cc5;
+  --sc:#eb2f33;
+  --ink:#03203d;
+  --muted:#476078;
+  --bg:#ffffff;
+  --soft:color-mix(in srgb,var(--st) 11%,#fff);
+  --line:color-mix(in srgb,var(--st) 24%,transparent);
+  --line-dark:color-mix(in srgb,#fff 14%,transparent);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{
+  font:400 1.05rem/1.65 'Instrument Sans',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{
+  font-family:'Bricolage Grotesque',system-ui,sans-serif;
+  line-height:1.06;
+  letter-spacing:-.025em;
+}
+h1{font-size:clamp(2.2rem,5vw,3.5rem)}
+h2{font-size:clamp(1.45rem,3vw,2rem);margin-bottom:.75rem}
+a{color:var(--eg);transition:color .18s ease,background-color .18s ease,border-color .18s ease,transform .18s ease}
+:focus-visible{outline:3px solid var(--sc);outline-offset:3px;border-radius:4px}
+
+.w{max-width:72rem;margin:auto;padding:0 1.5rem}
+section{padding:4rem 0}
+
+/* Header */
+header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:color-mix(in srgb,var(--eg) 92%,transparent);
+  backdrop-filter:blur(12px);
+  color:#fff;
+  border-bottom:1px solid var(--line-dark);
+}
+header .w{
+  display:flex;
+  align-items:center;
+  gap:1.25rem;
+  padding-top:.7rem;
+  padding-bottom:.7rem;
+}
+.brand-group{
+  display:flex;
+  flex-direction:column;
+  gap:.18rem;
+  margin-right:auto;
+  min-width:0;
+}
+.logo{
+  display:inline-flex;
+  align-items:center;
+  gap:.7rem;
+  text-decoration:none;
+  flex-shrink:0;
+  color:#fff;
+  font-family:'Bricolage Grotesque',system-ui,sans-serif;
+  font-weight:700;
+  font-size:1.25rem;
+  letter-spacing:-.02em;
+}
+.logo img{display:block;width:auto;height:54px;border-radius:6px}
+@media(min-width:760px){.logo img{height:64px}}
+.header-tagline{
+  font-size:.82rem;
+  line-height:1.25;
+  font-weight:500;
+  color:color-mix(in srgb,var(--st) 90%,#fff);
+  letter-spacing:.01em;
+}
+nav{display:flex;align-items:center;gap:1.5rem}
+nav a{color:color-mix(in srgb,#fff 86%,transparent);text-decoration:none;font-weight:600;font-size:.98rem}
+nav a:hover{color:#fff}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.5rem;
+  padding:.85rem 1.45rem;
+  font-size:1.02rem;
+  border-radius:8px;
+  font-weight:700;
+  text-decoration:none;
+  border:2px solid var(--sc);
+  background:var(--sc);
+  color:#fff;
+  cursor:pointer;
+  box-shadow:0 8px 24px color-mix(in srgb,var(--sc) 32%,transparent);
+}
+.btn:hover{background:#d92428;border-color:#d92428;transform:translateY(-1px)}
+header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 460px at 85% 15%,color-mix(in srgb,var(--st) 24%,transparent),transparent 65%),
+    linear-gradient(180deg,var(--eg) 0%,var(--eg-deep) 100%);
+  color:#fff;
+  padding:3.75rem 0 3.5rem;
+}
+.hero p{margin-top:.9rem;max-width:56ch;color:color-mix(in srgb,#fff 86%,transparent)}
+.hero em{font-style:normal;color:var(--sc)}
+
+/* Layout */
+.grid{display:grid;gap:2.25rem;align-items:start}
+@media(min-width:900px){.grid{grid-template-columns:1.35fr .65fr}}
+
+/* Form */
+.panel{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:2rem;
+  box-shadow:0 8px 24px color-mix(in srgb,var(--eg) 5%,transparent);
+}
+.fields{display:grid;gap:1.15rem}
+@media(min-width:640px){.row-2{grid-template-columns:1fr 1fr}}
+.field{display:flex;flex-direction:column;gap:.38rem}
+label{font-weight:700;font-size:.94rem;color:var(--ink)}
+.req{color:var(--sc)}
+input,select,textarea{
+  font:400 1rem/1.45 'Instrument Sans',system-ui,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  border:1px solid color-mix(in srgb,var(--eg) 24%,transparent);
+  border-radius:8px;
+  padding:.72rem .88rem;
+  width:100%;
+}
+textarea{min-height:7.5rem;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--eg);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--st) 28%,transparent)}
+.checks{display:grid;gap:.55rem;margin-top:.15rem}
+@media(min-width:640px){.checks{grid-template-columns:1fr 1fr}}
+.check{
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+  font-weight:500;
+  font-size:.95rem;
+  color:var(--muted);
+  cursor:pointer;
+}
+.check input{width:auto;accent-color:var(--eg)}
+.consent{display:flex;align-items:flex-start;gap:.6rem;font-size:.9rem;color:var(--muted);font-weight:400}
+.consent input{width:auto;margin-top:.22rem;accent-color:var(--eg)}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:.5rem}
+.status{font-size:.95rem;font-weight:600;color:var(--eg)}
+.status[data-state="error"]{color:var(--sc)}
+.copy-btn{
+  background:none;
+  border:0;
+  padding:0;
+  font:600 .92rem/1.4 'Instrument Sans',system-ui,sans-serif;
+  color:var(--eg);
+  text-decoration:underline;
+  cursor:pointer;
+}
+
+/* Side card */
+.side{
+  background:var(--soft);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:1.65rem;
+}
+.side ul{list-style:none;padding:0;display:grid;gap:.9rem;margin-top:.75rem}
+.side li{font-size:.96rem;color:var(--muted);padding-left:1.1rem;position:relative}
+.side li::before{content:"";position:absolute;left:0;top:.55rem;width:6px;height:6px;border-radius:50%;background:var(--sc)}
+.side strong{color:var(--ink)}
+.direct{margin-top:1.35rem;padding-top:1.15rem;border-top:1px solid var(--line);font-size:.93rem;color:var(--muted)}
+
+/* Footer */
+footer{
+  padding:3rem 0;
+  color:#fff;
+  background:linear-gradient(180deg,var(--eg) 0%,var(--eg-deep) 100%);
+  text-align:center;
+}
+footer p{margin:.4rem auto 0;color:color-mix(in srgb,#fff 78%,transparent)}
+footer a{color:#fff;font-weight:600}
+
+@media(max-width:759px){
+  header .w{flex-wrap:wrap;gap:.65rem 1rem}
+  nav{order:3;width:100%;gap:1.1rem;padding-top:.25rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+</style></head><body>
+<header><div class="w">
+<div class="brand-group">
+  <a class="logo" href="/"><img src="logo.svg" alt=""><span>Blazing Wave</span></a>
+  <span class="header-tagline">The blockchain grew up, so should your marketing.</span>
+</div>
+<nav aria-label="Main"><a href="/about.html">About us</a><a href="/#faq">FAQ</a></nav>
+<a class="btn" href="/contact.html" aria-current="page">Book an audit</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+<h1>Book a B2B <em>visibility audit</em></h1>
+<p>Share your stack, target buyers, and current acquisition channels. We review your LinkedIn presence, paid setup, and ICP messaging before our call.</p>
+</div></section>
+
+<section><div class="w grid">
+<div class="panel">
+  <h2>Audit intake</h2>
+  <form id="audit-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+    <div class="fields">
+      <div class="fields row-2">
+        <div class="field">
+          <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex Rivera">
+        </div>
+        <div class="field">
+          <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="alex@company.xyz">
+        </div>
+      </div>
+
+      <div class="fields row-2">
+        <div class="field">
+          <label for="company">Company name <span class="req" aria-hidden="true">*</span></label>
+          <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Acme Custody">
+        </div>
+        <div class="field">
+          <label for="role">Role / seniority <span class="req" aria-hidden="true">*</span></label>
+          <select id="role" name="role" required>
+            <option value="">Select role</option>
+            <option value="Founder / C-Suite">Founder / C-Suite</option>
+            <option value="VP / Head of Marketing">VP / Head of Marketing</option>
+            <option value="Growth / Demand Gen">Growth / Demand Gen</option>
+            <option value="BD / Partnerships">BD / Partnerships</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="fields row-2">
+        <div class="field">
+          <label for="website">Website URL <span class="req" aria-hidden="true">*</span></label>
+          <input id="website" name="website" type="url" autocomplete="url" required placeholder="https://company.xyz">
+        </div>
+        <div class="field">
+          <label for="linkedin">Founder or company LinkedIn URL</label>
+          <input id="linkedin" name="linkedin" type="url" placeholder="https://linkedin.com/company/...">
+        </div>
+      </div>
+
+      <div class="fields row-2">
+        <div class="field">
+          <label for="category">B2B blockchain vertical <span class="req" aria-hidden="true">*</span></label>
+          <select id="category" name="category" required>
+            <option value="">Select vertical</option>
+            <option value="Infrastructure / Rollups">Infrastructure / Rollups</option>
+            <option value="Custody & Wallets">Custody &amp; Wallets</option>
+            <option value="Payments & Stablecoins">Payments &amp; Stablecoins</option>
+            <option value="Tokenization / RWA">Tokenization / RWA</option>
+            <option value="Compliance / Analytics">Compliance / Analytics</option>
+            <option value="Developer Tools">Developer Tools</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="budget">Monthly marketing budget</label>
+          <select id="budget" name="budget">
+            <option value="">Select range</option>
+            <option value="Pilot inquiry (8-week 50% off)">Pilot inquiry (8-week 50% off)</option>
+            <option value="$5k - $15k / mo">$5k - $15k / mo</option>
+            <option value="$15k - $30k / mo">$15k - $30k / mo</option>
+            <option value="$30k+ / mo">$30k+ / mo</option>
+          </select>
+        </div>
+      </div>
+
+      <fieldset class="field" style="border:0;padding:0">
+        <legend style="font-weight:700;font-size:.94rem;color:var(--ink);margin-bottom:.35rem">Primary focus areas</legend>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="focus" value="LinkedIn social selling & personal branding">Social selling &amp; personal branding</label>
+          <label class="check"><input type="checkbox" name="focus" value="LinkedIn case-study & thought leader ads">LinkedIn case-study &amp; TLA ads</label>
+          <label class="check"><input type="checkbox" name="focus" value="LinkedIn lead-gen campaigns">LinkedIn lead-gen campaigns</label>
+          <label class="check"><input type="checkbox" name="focus" value="Google Ads demand capture">Google Ads demand capture</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="notes">Target ICP &amp; current bottleneck <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="notes" name="notes" required placeholder="Who are your ideal buyers, what have you tried so far, and what does pipeline success look like this quarter?"></textarea>
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>I agree to Blazing Wave reviewing this submission to prepare the audit and follow up by email.</span>
+      </label>
+
+      <div class="submit-row">
+        <button class="btn" type="submit">Request audit</button>
+        <div id="form-status" class="status" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </form>
+</div>
+
+<aside class="side">
+  <h2>What you get</h2>
+  <ul>
+    <li><strong>ICP &amp; LinkedIn review:</strong> Gap check on executive positioning, social selling angles, and buyer coverage.</li>
+    <li><strong>Paid media teardown:</strong> Assessment of case-study, thought leader, and search capture readiness.</li>
+    <li><strong>Actionable 8-week roadmap:</strong> Prioritized next steps—plus pilot eligibility if you fit our cohort.</li>
+  </ul>
+  <div class="direct">
+    Prefer email? <a href="mailto:info@blazingwave.agency?subject=Visibility%20audit">info@blazingwave.agency</a><br>
+    <button type="button" class="copy-btn" id="copy-email">Copy email address</button>
+    <span id="copy-note" class="status" aria-live="polite"></span>
+  </div>
+</aside>
+</div></section>
+</main>
+
+<footer><div class="w">
+<p><a href="/">Blazing Wave</a> — The blockchain grew up, so should your marketing.</p>
+<p><a href="mailto:info@blazingwave.agency">info@blazingwave.agency</a></p>
+</div></footer>
+
+<script>
+(function(){
+  var form=document.getElementById('audit-form');
+  var status=document.getElementById('form-status');
+  var copyBtn=document.getElementById('copy-email');
+  var copyNote=document.getElementById('copy-note');
+
+  if(copyBtn&&navigator.clipboard){
+    copyBtn.addEventListener('click',function(){
+      navigator.clipboard.writeText('info@blazingwave.agency').then(function(){
+        copyNote.textContent='Copied';
+      });
+    });
+  }
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){
+      form.reportValidity();
+      status.dataset.state='error';
+      status.textContent='Please complete all required fields.';
+      return;
+    }
+    var action=form.getAttribute('action');
+    if(!action||action.indexOf('YOUR_FORM_ID')!==-1){
+      status.dataset.state='error';
+      status.textContent='Connect your form endpoint URL before deploying.';
+      return;
+    }
+    status.dataset.state='';
+    status.textContent='Sending...';
+    fetch(action,{
+      method:'POST',
+      body:new FormData(form),
+      headers:{'Accept':'application/json'}
+    }).then(function(res){
+      if(res.ok){
+        form.reset();
+        status.dataset.state='';
+        status.textContent='Audit request received. We will reply within 1 business day.';
+      }else{
+        status.dataset.state='error';
+        status.textContent='Submission failed. Email info@blazingwave.agency directly.';
+      }
+    }).catch(function(){
+      status.dataset.state='error';
+      status.textContent='Network error. Email info@blazingwave.agency directly.';
+    });
+  });
+})();
+</script></body></html>
