@@ -1,8 +1,9 @@
-<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://formspree.io; base-uri 'none'; form-action 'self' https://formspree.io"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; frame-src https://challenges.cloudflare.com; connect-src 'self' https://formspree.io https://challenges.cloudflare.com; base-uri 'none'; form-action 'self' https://formspree.io"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Book an Audit | Blazing Wave</title><meta name="description" content="Request a B2B marketing visibility audit for your blockchain company.">
 <meta property="og:title" content="Book an Audit | Blazing Wave"><meta property="og:description" content="Request a B2B marketing visibility audit for your blockchain company."><meta property="og:type" content="website">
 <link rel="icon" href="logo.svg">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <style>
 :root{
   --eg:#03203d;
@@ -102,7 +103,8 @@ nav a:hover{color:#fff}
   cursor:pointer;
   box-shadow:0 8px 24px color-mix(in srgb,var(--sc) 32%,transparent);
 }
-.btn:hover{background:#d92428;border-color:#d92428;transform:translateY(-1px)}
+.btn:hover:not(:disabled){background:#d92428;border-color:#d92428;transform:translateY(-1px)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
 header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 
 /* Hero */
@@ -131,6 +133,13 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 .fields{display:grid;gap:1.15rem}
 @media(min-width:640px){.row-2{grid-template-columns:1fr 1fr}}
 .field{display:flex;flex-direction:column;gap:.38rem}
+.hp-wrap{
+  position:absolute;
+  left:-9999px;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+}
 label{font-weight:700;font-size:.94rem;color:var(--ink)}
 .req{color:var(--sc)}
 input,select,textarea{
@@ -221,22 +230,26 @@ footer a{color:#fff;font-weight:600}
 <div class="panel">
   <h2>Audit intake</h2>
   <form id="audit-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+    <div class="hp-wrap" aria-hidden="true">
+      <label for="website_confirm">Leave this field blank</label>
+      <input id="website_confirm" name="website_confirm" type="text" tabindex="-1" autocomplete="off">
+    </div>
     <div class="fields">
       <div class="fields row-2">
         <div class="field">
           <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
-          <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex Rivera">
+          <input id="name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Alex Rivera">
         </div>
         <div class="field">
           <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
-          <input id="email" name="email" type="email" autocomplete="email" required placeholder="alex@company.xyz">
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="alex@company.xyz">
         </div>
       </div>
 
       <div class="fields row-2">
         <div class="field">
           <label for="company">Company name <span class="req" aria-hidden="true">*</span></label>
-          <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Acme Custody">
+          <input id="company" name="company" type="text" autocomplete="organization" required maxlength="140" placeholder="Acme Custody">
         </div>
         <div class="field">
           <label for="role">Role / seniority <span class="req" aria-hidden="true">*</span></label>
@@ -254,11 +267,11 @@ footer a{color:#fff;font-weight:600}
       <div class="fields row-2">
         <div class="field">
           <label for="website">Website URL <span class="req" aria-hidden="true">*</span></label>
-          <input id="website" name="website" type="url" autocomplete="url" required placeholder="https://company.xyz">
+          <input id="website" name="website" type="url" autocomplete="url" required maxlength="250" placeholder="https://company.xyz">
         </div>
         <div class="field">
           <label for="linkedin">Founder or company LinkedIn URL</label>
-          <input id="linkedin" name="linkedin" type="url" placeholder="https://linkedin.com/company/...">
+          <input id="linkedin" name="linkedin" type="url" maxlength="250" placeholder="https://linkedin.com/company/...">
         </div>
       </div>
 
@@ -300,7 +313,7 @@ footer a{color:#fff;font-weight:600}
 
       <div class="field">
         <label for="notes">Target ICP &amp; current bottleneck <span class="req" aria-hidden="true">*</span></label>
-        <textarea id="notes" name="notes" required placeholder="Who are your ideal buyers, what have you tried so far, and what does pipeline success look like this quarter?"></textarea>
+        <textarea id="notes" name="notes" required maxlength="2000" placeholder="Who are your ideal buyers, what have you tried so far, and what does pipeline success look like this quarter?"></textarea>
       </div>
 
       <label class="consent">
@@ -308,8 +321,10 @@ footer a{color:#fff;font-weight:600}
         <span>I agree to Blazing Wave reviewing this submission to prepare the audit and follow up by email.</span>
       </label>
 
+      <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
+
       <div class="submit-row">
-        <button class="btn" type="submit">Request audit</button>
+        <button id="submit-btn" class="btn" type="submit">Request audit</button>
         <div id="form-status" class="status" role="status" aria-live="polite"></div>
       </div>
     </div>
@@ -340,9 +355,13 @@ footer a{color:#fff;font-weight:600}
 <script>
 (function(){
   var form=document.getElementById('audit-form');
+  var submitBtn=document.getElementById('submit-btn');
   var status=document.getElementById('form-status');
   var copyBtn=document.getElementById('copy-email');
   var copyNote=document.getElementById('copy-note');
+  var renderedAt=Date.now();
+  var lastSubmitAt=0;
+  var COOLDOWN_MS=30000;
 
   if(copyBtn&&navigator.clipboard){
     copyBtn.addEventListener('click',function(){
@@ -352,38 +371,78 @@ footer a{color:#fff;font-weight:600}
     });
   }
 
+  function setStatus(msg,isError){
+    status.dataset.state=isError?'error':'';
+    status.textContent=msg;
+  }
+
   form.addEventListener('submit',function(e){
     e.preventDefault();
+    var hp=form.querySelector('[name="website_confirm"]');
+    if(hp&&hp.value.trim()!==''){
+      form.reset();
+      setStatus('Audit request received. We will reply within 1 business day.',false);
+      return;
+    }
+    if(Date.now()-renderedAt<3000){
+      setStatus('Please take a moment to review your details before submitting.',true);
+      return;
+    }
+    if(Date.now()-lastSubmitAt<COOLDOWN_MS){
+      setStatus('Please wait a few seconds before sending another request.',true);
+      return;
+    }
     if(!form.checkValidity()){
       form.reportValidity();
-      status.dataset.state='error';
-      status.textContent='Please complete all required fields.';
+      setStatus('Please complete all required fields.',true);
       return;
     }
     var action=form.getAttribute('action');
+    var siteKeyEl=form.querySelector('.cf-turnstile');
+    var siteKey=siteKeyEl?siteKeyEl.getAttribute('data-sitekey'):'';
     if(!action||action.indexOf('YOUR_FORM_ID')!==-1){
-      status.dataset.state='error';
-      status.textContent='Connect your form endpoint URL before deploying.';
+      setStatus('Connect your form endpoint URL before deploying.',true);
       return;
     }
-    status.dataset.state='';
-    status.textContent='Sending...';
+    if(!siteKey||siteKey.indexOf('YOUR_TURNSTILE_SITE_KEY')!==-1){
+      setStatus('Add your Turnstile site key before deploying.',true);
+      return;
+    }
+    var tokenInput=form.querySelector('[name="cf-turnstile-response"]');
+    if(!tokenInput||!tokenInput.value){
+      setStatus('Complete the verification check before submitting.',true);
+      return;
+    }
+
+    submitBtn.disabled=true;
+    setStatus('Sending...',false);
+
+    var controller=typeof AbortController!=='undefined'?new AbortController():null;
+    var timer=controller?setTimeout(function(){controller.abort();},12000):null;
+
     fetch(action,{
       method:'POST',
       body:new FormData(form),
-      headers:{'Accept':'application/json'}
+      headers:{'Accept':'application/json'},
+      signal:controller?controller.signal:undefined
     }).then(function(res){
+      if(timer)clearTimeout(timer);
       if(res.ok){
+        lastSubmitAt=Date.now();
         form.reset();
-        status.dataset.state='';
-        status.textContent='Audit request received. We will reply within 1 business day.';
+        if(window.turnstile&&typeof window.turnstile.reset==='function'){
+          window.turnstile.reset();
+        }
+        setStatus('Audit request received. We will reply within 1 business day.',false);
       }else{
-        status.dataset.state='error';
-        status.textContent='Submission failed. Email info@blazingwave.agency directly.';
+        setStatus('Submission failed. Email info@blazingwave.agency directly.',true);
       }
-    }).catch(function(){
-      status.dataset.state='error';
-      status.textContent='Network error. Email info@blazingwave.agency directly.';
+    }).catch(function(err){
+      if(timer)clearTimeout(timer);
+      var msg=err&&err.name==='AbortError'?'Request timed out. Email info@blazingwave.agency directly.':'Network error. Email info@blazingwave.agency directly.';
+      setStatus(msg,true);
+    }).finally(function(){
+      submitBtn.disabled=false;
     });
   });
 })();
