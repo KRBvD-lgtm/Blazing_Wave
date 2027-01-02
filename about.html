@@ -153,12 +153,12 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 /* Founder card */
 .founder-card{
   margin:2.25rem auto 0;
-  max-width:23rem;
+  max-width:25.5rem;
   text-align:left;
   background:#fff;
   border:1px solid var(--line);
   border-radius:12px;
-  padding:.95rem;
+  padding:1rem;
   box-shadow:0 14px 36px color-mix(in srgb,var(--eg) 9%,transparent);
 }
 .photo{
@@ -172,10 +172,10 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
   align-items:center;
   justify-content:space-between;
   gap:.75rem;
-  margin-top:.85rem;
+  margin-top:.9rem;
 }
 .role{
-  font-size:1rem;
+  font-size:1.02rem;
   font-weight:700;
   color:var(--eg);
   text-decoration:none;
@@ -185,8 +185,8 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  width:1.45rem;
-  height:1.45rem;
+  width:1.5rem;
+  height:1.5rem;
   border-radius:4px;
   background:var(--st);
   color:#fff;
@@ -199,25 +199,32 @@ header .btn{padding:.62rem 1.05rem;font-size:.95rem;box-shadow:none}
 .founder-tags{
   display:flex;
   flex-direction:column;
-  align-items:flex-start;
-  gap:.45rem;
+  gap:.5rem;
   margin-top:.85rem;
 }
 .founder-tag{
-  display:inline-block;
-  font-size:.76rem;
-  line-height:1.35;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:.25rem .4rem;
+  font-size:.82rem;
+  line-height:1.45;
   color:var(--muted);
-  background:#fff;
+  background:var(--soft);
   border:1px solid var(--line);
-  border-radius:6px;
-  padding:.32rem .6rem;
+  border-radius:8px;
+  padding:.48rem .7rem;
 }
 .founder-tag strong{
   color:var(--ink);
+  font-size:.74rem;
   font-weight:700;
-  letter-spacing:.03em;
+  letter-spacing:.05em;
   text-transform:uppercase;
+}
+.founder-sep{
+  color:color-mix(in srgb,var(--muted) 65%,transparent);
+  font-weight:600;
 }
 
 /* CTA Band */
@@ -300,9 +307,9 @@ footer a:hover{color:var(--st)}
           <a class="li-badge" href="https://www.linkedin.com/in/kevinrobertbenjaminvandorp/" target="_blank" rel="noopener noreferrer" aria-label="Kevin van Dorp on LinkedIn">in</a>
         </div>
         <div class="founder-tags">
-          <span class="founder-tag"><strong>Programmatic</strong> - Fortune 500 (Nestlé, Bayer, Delta)</span>
-          <span class="founder-tag"><strong>Web3 Growth</strong> - Animoca Brands, Chiliz</span>
-          <span class="founder-tag"><strong>B2B Product Marketing</strong> - Various large Dutch IT Enterprises</span>
+          <span class="founder-tag"><strong>Programmatic</strong> <span class="founder-sep">·</span> Fortune 500 (Nestlé, Bayer, Delta)</span>
+          <span class="founder-tag"><strong>Web3 Growth</strong> <span class="founder-sep">·</span> Animoca Brands, Chiliz</span>
+          <span class="founder-tag"><strong>B2B Product Marketing</strong> <span class="founder-sep">·</span> Various large Dutch IT Enterprises</span>
         </div>
       </figcaption>
     </figure>
